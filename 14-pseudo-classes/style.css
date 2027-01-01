@@ -1,0 +1,47 @@
+a:link {
+  color: hsl(200, 100%, 70%);
+}
+
+a:hover {
+  color: hsl(200, 100%, 80%);
+  font-size: 1.1em;
+}
+
+a:active {
+  color: hsl(200, 100%, 50%);
+  font-size: 1.1em;
+}
+
+a:visited {
+  color: hsl(0, 0%, 70%);
+}
+
+li:hover {
+  background-color: hsl(60, 100%, 70%);
+}
+
+li:not(:hover) {
+  background-color: hsl(0, 0%, 70%);
+}
+
+/* li:nth-child(odd) {
+    background-color: lightblue;
+}
+
+li:nth-child(3n + 1) {
+    background-color: lightblue;
+}
+
+li:nth-child(3n + 2) {
+    background-color: lightblue;
+} */
+
+#greeting p {
+  background-color: hsl(200, 100%, 80%);
+  padding: 10px;
+  display: none;
+}
+
+#greeting:hover p {
+  display: block;
+}
