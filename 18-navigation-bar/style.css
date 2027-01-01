@@ -1,0 +1,37 @@
+body {
+  margin: 0px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.navbar ul {
+  list-style-type: none; /* remove the bullet points */
+  background-color: hsl(0, 0%, 25%);
+  padding: 0px;
+  margin: 0px;
+  overflow: hidden; /* keeps the floated items inside the ul */
+}
+
+/* Horizontal navigation bar. Remove this rule for a vertical one */
+.navbar li {
+  float: left;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+  display: block; /* the whole block is clickable, not just the text */
+  text-align: center;
+}
+
+.navbar a:hover {
+  background-color: hsl(0, 0%, 10%);
+}
+
+main {
+  margin-left: 20px;
+  margin-right: 20px;
+}
