@@ -2,6 +2,10 @@ a:link {
   color: hsl(200, 100%, 70%);
 }
 
+a:visited {
+  color: hsl(0, 0%, 70%);
+}
+
 a:hover {
   color: hsl(200, 100%, 80%);
   font-size: 1.1em;
@@ -10,10 +14,6 @@ a:hover {
 a:active {
   color: hsl(200, 100%, 50%);
   font-size: 1.1em;
-}
-
-a:visited {
-  color: hsl(0, 0%, 70%);
 }
 
 li:hover {
