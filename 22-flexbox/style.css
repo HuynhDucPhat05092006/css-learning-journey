@@ -1,0 +1,74 @@
+.container {
+  display: flex;
+  border: 10px solid black;
+  height: 90vh;
+
+  /* flex-direction = direction of the main axis */
+  /* flex-direction: row; */ /* default */
+  /* flex-direction: row-reverse; */
+  /* flex-direction: column; */
+  /* flex-direction: column-reverse; */
+
+  /* justify-content = alignment on the main axis */
+  /* justify-content: flex-start; */
+  /* justify-content: flex-end; */
+  /* justify-content: center; */
+  /* justify-content: space-between; */
+  /* justify-content: space-around; */
+  justify-content: space-evenly;
+
+  /* align-items = alignment on the cross axis */
+  /* align-items: flex-start; */
+  /* align-items: flex-end; */
+  /* align-items: baseline; */ /* lines up the text */
+  align-items: center;
+
+  /* flex-wrap = move items to a new line when there is no room */
+  /* flex-wrap: nowrap; */ /* default */
+  /* flex-wrap: wrap; */
+  /* flex-wrap: wrap-reverse; */
+
+  /* align-content = space between the lines, needs flex-wrap: wrap */
+  /* align-content: flex-start; */
+  /* align-content: flex-end; */
+  /* align-content: center; */
+  /* align-content: space-between; */
+  /* align-content: space-evenly; */
+
+  /* gap = space between the items */
+  /* column-gap: 1em; */
+  /* row-gap: 1em; */
+}
+
+.box {
+  width: 150px;
+  height: 150px;
+  font-size: 8em;
+  text-align: center;
+  border-radius: 15px;
+}
+
+#box1 {
+  background-color: hsl(0, 100%, 65%);
+
+  /* align-self = align-items, but for a single item */
+  /* align-self: flex-start; */
+  /* align-self: center; */
+  /* align-self: flex-end; */
+}
+
+#box2 {
+  background-color: hsl(60, 100%, 65%);
+
+  /* order = position among the items, default is 0 */
+  /* order: 1; */ /* moves to the end */
+  /* order: -1; */ /* moves to the beginning */
+}
+
+#box3 {
+  background-color: hsl(120, 100%, 40%);
+}
+
+#box4 {
+  background-color: hsl(200, 100%, 60%);
+}
