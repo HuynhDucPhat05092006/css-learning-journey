@@ -1,0 +1,26 @@
+div {
+  background-color: hsl(0, 100%, 75%);
+  width: 100px;
+  height: 100px;
+
+  /* display: block; */
+  /* display: inline; */
+
+  /* display: inline-block;
+    visibility: hidden; */
+
+  /* display: none; */
+}
+
+span {
+  background-color: hsl(200, 100%, 75%);
+  width: 100px;
+  height: 100px;
+
+  /* display: block; */
+  /* display: inline; */
+
+  display: inline-block;
+
+  /* display: none; */
+}
