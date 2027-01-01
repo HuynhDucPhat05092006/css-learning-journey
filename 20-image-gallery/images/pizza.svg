@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#f7dfd3"/>
+  <circle cx="300" cy="200" r="165" fill="#c98a3f"/>
+  <circle cx="300" cy="200" r="143" fill="#f6c84c"/>
+  <circle cx="300" cy="120" r="24" fill="#c5341f"/>
+  <circle cx="375" cy="165" r="24" fill="#c5341f"/>
+  <circle cx="360" cy="255" r="24" fill="#c5341f"/>
+  <circle cx="280" cy="280" r="24" fill="#c5341f"/>
+  <circle cx="215" cy="225" r="24" fill="#c5341f"/>
+  <circle cx="230" cy="145" r="24" fill="#c5341f"/>
+  <circle cx="295" cy="200" r="24" fill="#c5341f"/>
+  <ellipse cx="260" cy="185" rx="15" ry="7" fill="#4c9a2c" transform="rotate(30 260 185)"/>
+  <ellipse cx="340" cy="210" rx="15" ry="7" fill="#4c9a2c" transform="rotate(-30 340 210)"/>
+  <ellipse cx="320" cy="305" rx="15" ry="7" fill="#4c9a2c" transform="rotate(10 320 305)"/>
+  <ellipse cx="335" cy="120" rx="15" ry="7" fill="#4c9a2c" transform="rotate(60 335 120)"/>
+  <path d="M300 35V365M157 117L443 283M443 117L157 283" stroke="#c98a3f" stroke-width="4"/>
+</svg>
