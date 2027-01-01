@@ -1,0 +1,46 @@
+.icons {
+  text-align: center;
+}
+
+.icons a {
+  text-decoration: none; /* remove the underline of the links */
+}
+
+.icons i {
+  margin-right: 20px;
+}
+
+/* class="fa-solid fa-house" -> replace the space with a dot.
+   No space between them = one element that has BOTH classes */
+.fa-solid.fa-house {
+  color: hsl(0, 0%, 66%);
+}
+
+.fa-brands.fa-twitter {
+  color: hsl(203, 89%, 50%);
+}
+
+.fa-brands.fa-youtube {
+  color: hsl(0, 100%, 50%);
+}
+
+.fa-brands.fa-tiktok {
+  color: hsl(0, 0%, 10%);
+}
+
+/* Hover = same color, higher lightness */
+.fa-solid.fa-house:hover {
+  color: hsl(0, 0%, 76%);
+}
+
+.fa-brands.fa-twitter:hover {
+  color: hsl(203, 89%, 60%);
+}
+
+.fa-brands.fa-youtube:hover {
+  color: hsl(0, 100%, 60%);
+}
+
+.fa-brands.fa-tiktok:hover {
+  color: hsl(0, 0%, 30%);
+}
