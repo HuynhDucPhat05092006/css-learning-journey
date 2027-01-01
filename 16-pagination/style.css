@@ -1,0 +1,23 @@
+.pagination {
+  text-align: center;
+}
+
+.pagination a {
+  color: black;
+  text-decoration: none;
+  padding: 8px 15px;
+  display: inline-block; /* lets us adjust width and height */
+}
+
+/* The link of the current page */
+.pagination a.active {
+  background-color: hsl(120, 60%, 60%);
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+/* Hovered over, but NOT the current page */
+.pagination a:hover:not(.active) {
+  background-color: hsl(0, 0%, 85%);
+  border-radius: 5px;
+}
