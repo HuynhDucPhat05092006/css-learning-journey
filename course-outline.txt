@@ -1,0 +1,24 @@
+#1 Introduction to CSS 🎨
+#2 colors 🖌️
+#3 fonts 🔤
+#4 borders 🖼
+#5 shadows 👥
+#6 margins ↔️
+#7 float 🎈
+#8 overflow 🌊
+#9 display property 🧱
+#10 height and width 📏
+#11 positions 🎯
+#12 background images 🏙️
+#13 combinators ➕
+#14 pseudo-classes ☟
+#15 pseudo-elements ✔
+#16 pagination 🕮
+#17 dropdown menus 🔻
+#18 navigation bar 🧭
+#19 website layout 🗺️
+#20 image gallery 📷
+#21 icons 🐤
+#22 flexbox 💪
+#23 transformations 🔄
+#24 animations 🎬
