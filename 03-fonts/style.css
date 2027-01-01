@@ -1,0 +1,22 @@
+@font-face {
+  src: url("./fonts/Roboto-Regular.ttf");
+  font-family: Roboto-Regular;
+}
+
+@font-face {
+  src: url("./fonts/OpenSans-VariableFont_wdth\,wght.ttf");
+  font-family: OpenSans;
+}
+
+h1 {
+  /* font-family: Roboto, Verdana, Arial; */ /* GG Fonts API */
+  font-family: Roboto-Regular, Verdana, Arial;
+}
+
+p {
+  /* font-family: "Open Sans", "Lucida console", 'Courier New', "Courier New"; */ /* GG Fonts API */
+  font-family: OpenSans, "Lucida console", "Courier New", "Courier New";
+  font-size: 1em; /* 1em = 100%; 1.5em = 150% */
+  font-weight: bold;
+  font-style: italic;
+}
