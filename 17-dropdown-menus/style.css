@@ -1,0 +1,43 @@
+/* inline-block = only as wide as the button, so the menu
+   does not open when hovering over the empty space beside it */
+.dropdown {
+  display: inline-block;
+}
+
+.dropdown button {
+  background-color: hsl(0, 100%, 60%);
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown a {
+  display: block;
+  color: black;
+  text-decoration: none;
+  padding: 10px 15px;
+}
+
+.dropdown .content {
+  display: none; /* hidden until we hover */
+  position: absolute; /* out of the normal flow, does not push the text down */
+  background-color: hsl(0, 0%, 95%);
+  min-width: 100px;
+  box-shadow: 2px 2px 5px hsla(0, 0%, 0%, 0.8); /* x, y, blur, color */
+}
+
+/* Hover over the dropdown -> show the content */
+.dropdown:hover .content {
+  display: block;
+}
+
+/* Hover over the dropdown -> change the button */
+.dropdown:hover button {
+  background-color: hsl(0, 100%, 70%);
+}
+
+/* Hover over a link -> highlight that link */
+.dropdown a:hover {
+  background-color: hsl(0, 0%, 90%);
+}
